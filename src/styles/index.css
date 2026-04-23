@@ -1,0 +1,94 @@
+:root {
+  --color-primary: #7C5DFA;
+  --color-primary-hover: #9277FF;
+  --color-danger: #EC5757;
+  --color-danger-hover: #FF9797;
+  
+  --color-paid: #33D69F;
+  --color-paid-bg: rgba(51, 214, 159, 0.06);
+  --color-pending: #FF8F00;
+  --color-pending-bg: rgba(255, 143, 0, 0.06);
+
+  --transition: all 0.3s ease;
+}
+
+[data-theme='light'] {
+  --color-bg: #F8F8FB;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F8F8FB;
+  --color-text: #0C0E16;
+  --color-text-secondary: #888EB0;
+  --color-text-tertiary: #7E88C3;
+  --color-border: #DFE3FA;
+  --color-input-bg: #FFFFFF;
+  --color-input-border: #DFE3FA;
+  --color-sidebar: #373B53;
+  --color-draft: #373B53;
+  --color-draft-bg: rgba(55, 59, 83, 0.06);
+  --color-btn-draft: #373B53;
+  --color-btn-draft-bg: #F9FAFE;
+  --color-btn-draft-hover: #DFE3FA;
+  --color-shadow: rgba(72, 84, 159, 0.25);
+}
+
+[data-theme='dark'] {
+  --color-bg: #141625;
+  --color-surface: #1E2139;
+  --color-surface-hover: #252945;
+  --color-text: #FFFFFF;
+  --color-text-secondary: #DFE3FA;
+  --color-text-tertiary: #888EB0;
+  --color-border: #252945;
+  --color-input-bg: #1E2139;
+  --color-input-border: #252945;
+  --color-sidebar: #1E2139;
+  --color-draft: #DFE3FA;
+  --color-draft-bg: rgba(223, 227, 250, 0.06);
+  --color-btn-draft: #DFE3FA;
+  --color-btn-draft-bg: #373B53;
+  --color-btn-draft-hover: #1E2139;
+  --color-shadow: rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'League Spartan', 'Spartan', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

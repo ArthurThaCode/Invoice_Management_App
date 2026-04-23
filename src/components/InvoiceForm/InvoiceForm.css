@@ -1,0 +1,205 @@
+.invoice-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  display: flex;
+}
+
+.invoice-form-container {
+  background-color: var(--color-bg);
+  width: 100%;
+  max-width: 719px;
+  height: 100%;
+  overflow-y: auto;
+  padding: 56px;
+  position: relative;
+  border-radius: 0 20px 20px 0;
+}
+
+@media (min-width: 1024px) {
+  .invoice-form-container {
+    padding-left: 159px; /* to account for sidebar width */
+  }
+}
+
+.invoice-form-container h2 {
+  margin-bottom: 48px;
+  font-size: 24px;
+}
+
+.invoice-form section {
+  margin-bottom: 48px;
+}
+
+.invoice-form h4 {
+  color: var(--color-primary);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-bottom: 32px;
+}
+
+.right-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* Item List CSS */
+.item-list-section h3 {
+  font-size: 18px;
+  color: #777F98;
+  margin-bottom: 16px;
+}
+
+.item-list-headers {
+  display: grid;
+  grid-template-columns: 3.5fr 1fr 2fr 1fr 0.5fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  color: var(--color-text-tertiary);
+  font-size: 13px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 3.5fr 1fr 2fr 1fr 0.5fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.item-total {
+  font-weight: 700;
+  color: var(--color-text-tertiary);
+  display: flex;
+  align-items: center;
+}
+
+.delete-item-btn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.delete-item-btn svg path {
+  transition: var(--transition);
+}
+
+.delete-item-btn:hover svg path {
+  fill: var(--color-danger);
+}
+
+.btn-add-item {
+  width: 100%;
+  margin-top: 16px;
+  background-color: var(--color-surface-hover);
+}
+
+.global-error {
+  color: var(--color-danger);
+  font-size: 10px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+@media (min-width: 768px) {
+  .mobile-only {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .invoice-form-container {
+    padding: 32px 24px;
+    border-radius: 0;
+  }
+  
+  .form-row-2,
+  .form-row-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .form-row-3 .input-group:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+  
+  .item-row {
+    grid-template-columns: 1fr 2fr 1fr 0.5fr;
+    grid-template-rows: auto auto;
+    row-gap: 24px;
+    column-gap: 16px;
+    margin-bottom: 48px;
+  }
+  
+  .item-name {
+    grid-column: 1 / -1;
+  }
+  
+  .item-qty {
+    grid-column: 1;
+  }
+  
+  .item-price {
+    grid-column: 2;
+  }
+  
+  .item-total {
+    grid-column: 3;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  
+  .item-total .label-text {
+    color: var(--color-text-tertiary);
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+  
+  .item-action {
+    grid-column: 4;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 24px;
+  }
+}

@@ -1,0 +1,42 @@
+.btn {
+  border-radius: 24px;
+  padding: 16px 24px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: white;
+}
+.btn-danger:hover {
+  background-color: var(--color-danger-hover);
+}
+
+.btn-draft {
+  background-color: var(--color-btn-draft-bg);
+  color: var(--color-btn-draft);
+}
+.btn-draft:hover {
+  background-color: var(--color-btn-draft-hover);
+}
+
+.btn-edit {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-secondary);
+}
+.btn-edit:hover {
+  background-color: var(--color-border);
+}
